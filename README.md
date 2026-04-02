@@ -229,5 +229,5 @@ Each player gets a unique coloured bounding box, persistent ID, real-time speed 
 
 ---
 
-## 📄 License
-MIT — use freely for educational / assignment purposes.
+## 📄 Author
+Shivansh Singh
